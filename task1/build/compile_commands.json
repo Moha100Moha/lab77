@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/Lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\Lab7.dir\\main.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\Lab7\\main.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/Lab7/main.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/Lab7/build/CMakeFiles/Lab7.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/Lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\Lab7.dir\\task1.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\Lab7\\task1.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/Lab7/task1.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/Lab7/build/CMakeFiles/Lab7.dir/task1.cpp.obj"
+}
+]

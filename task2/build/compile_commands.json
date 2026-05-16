@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/task2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/task2 -g -std=gnu++17 -o tests\\CMakeFiles\\test1.dir\\test1.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\task2\\tests\\test1.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/task2/tests/test1.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CMakeFiles/test1.dir/test1.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/task2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/task2 -g -std=gnu++17 -o tests\\CMakeFiles\\test1.dir\\__\\logic.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\task2\\logic.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/task2/logic.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CMakeFiles/test1.dir/__/logic.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/task2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/task2 -g -std=gnu++17 -o tests\\CMakeFiles\\test2.dir\\test2.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\task2\\tests\\test2.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/task2/tests/test2.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CMakeFiles/test2.dir/test2.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/task2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/task2 -g -std=gnu++17 -o tests\\CMakeFiles\\test2.dir\\__\\logic.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\task2\\logic.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/task2/logic.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CMakeFiles/test2.dir/__/logic.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/task2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/task2 -g -std=gnu++17 -o tests\\CMakeFiles\\test3.dir\\test3.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\task2\\tests\\test3.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/task2/tests/test3.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CMakeFiles/test3.dir/test3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/task2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/task2 -g -std=gnu++17 -o tests\\CMakeFiles\\test3.dir\\__\\logic.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\task2\\logic.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/task2/logic.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CMakeFiles/test3.dir/__/logic.cpp.obj"
+}
+]

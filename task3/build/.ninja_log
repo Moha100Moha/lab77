@@ -1,0 +1,13 @@
+# ninja log v7
+382	515	7994115483065581	task3.exe	c12c4c3884f37e6
+13	66	7994368800333921	C:/Users/Mohammed/Desktop/Programming/task3/build/CMakeFiles/cmake.verify_globs	e544c08b9e4d865f
+70	751	7994368800906605	tests/CMakeFiles/test1.dir/test1.cpp.obj	1b0d5273a2b6cd37
+74	741	7994368800946610	tests/CMakeFiles/test1.dir/__/logic.cpp.obj	1f9b29ec0fd4b3fa
+751	917	7994368807719403	tests/test1.exe	6f74e20ca44cab92
+88	727	7994368801086619	tests/CMakeFiles/test2.dir/__/logic.cpp.obj	705d4a22b9dc58bb
+112	774	7994368801336612	tests/CMakeFiles/test3.dir/__/logic.cpp.obj	26f0f3980a1d26e4
+102	784	7994368801226617	tests/CMakeFiles/test3.dir/test3.cpp.obj	459e49a1c9487f82
+78	797	7994368800996619	tests/CMakeFiles/test2.dir/test2.cpp.obj	6d75cd389934dc82
+785	938	7994368808049418	tests/test3.exe	4c1081eb682d8d7b
+797	952	7994368808179406	tests/test2.exe	99e990a17a0c996f
+16	57	7994370996403680	C:/Users/Mohammed/Desktop/Programming/task3/build/CMakeFiles/cmake.verify_globs	e544c08b9e4d865f

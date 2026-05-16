@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/cmake_install.cmake",
+		"C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/cmake_install.cmake",
+		"C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/cmake_install.cmake",
+		"C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

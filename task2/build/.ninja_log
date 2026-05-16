@@ -1,0 +1,21 @@
+# ninja log v7
+21	144	7994269092681708	C:/Users/Mohammed/Desktop/Programming/task2/build/CMakeFiles/cmake.verify_globs	9de9c56c338c9964
+52	280	7994282168961342	build.ninja	e09ea480da8858e5
+52	280	7994282168751349	C:/Users/Mohammed/Desktop/Programming/task2/build/cmake_install.cmake	e09ea480da8858e5
+52	280	7994282168861340	C:/Users/Mohammed/Desktop/Programming/task2/build/tests/cmake_install.cmake	e09ea480da8858e5
+52	280	7994282168781341	C:/Users/Mohammed/Desktop/Programming/task2/build/CTestTestfile.cmake	e09ea480da8858e5
+52	280	7994282168891343	C:/Users/Mohammed/Desktop/Programming/task2/build/tests/CTestTestfile.cmake	e09ea480da8858e5
+46	116	7994048648286114	tests/CMakeFiles/test1.dir/test1.cpp.obj	b9c32ff4fb0f0526
+150	500	7994269093953871	tests/CMakeFiles/test2.dir/test2.cpp.obj	65a8b431d071df73
+40	204	7994068477378153	tests/CMakeFiles/test2.dir/__/logic.cpp.obj	911b73cee6bcddcd
+36	210	7994068477337715	tests/CMakeFiles/test1.dir/__/logic.cpp.obj	19b9c0f5e422311d
+205	284	7994068479018370	tests/test2.exe	99e990a17a0c996f
+210	284	7994068479078371	tests/test1.exe	6f74e20ca44cab92
+156	473	7994269094003971	tests/CMakeFiles/test3.dir/test3.cpp.obj	b5a05d4755f79571
+10	44	7994282190778557	C:/Users/Mohammed/Desktop/Programming/task2/build/CMakeFiles/cmake.verify_globs	9de9c56c338c9964
+53	317	7994282191221611	tests/CMakeFiles/test3.dir/__/logic.cpp.obj	983e4165bc46a8a3
+47	325	7994282191155285	tests/CMakeFiles/test1.dir/__/logic.cpp.obj	19b9c0f5e422311d
+50	334	7994282191191416	tests/CMakeFiles/test2.dir/__/logic.cpp.obj	911b73cee6bcddcd
+318	431	7994282193862356	tests/test3.exe	4c1081eb682d8d7b
+325	431	7994282193932362	tests/test1.exe	6f74e20ca44cab92
+334	440	7994282194032362	tests/test2.exe	99e990a17a0c996f

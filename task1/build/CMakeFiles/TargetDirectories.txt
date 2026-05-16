@@ -1,0 +1,3 @@
+C:/Users/Mohammed/Desktop/Programming/Lab7/build/CMakeFiles/Lab7.dir
+C:/Users/Mohammed/Desktop/Programming/Lab7/build/CMakeFiles/edit_cache.dir
+C:/Users/Mohammed/Desktop/Programming/Lab7/build/CMakeFiles/rebuild_cache.dir

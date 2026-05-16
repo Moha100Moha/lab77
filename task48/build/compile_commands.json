@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48 -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\tests.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\gtests\\tests.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/gtests/tests.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/CMakeFiles/tests.dir/tests.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48 -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task4.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\task4.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/task4.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/CMakeFiles/tests.dir/__/task4.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48 -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task5.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\task5.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/task5.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/CMakeFiles/tests.dir/__/task5.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48 -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task6.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\task6.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/task6.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/CMakeFiles/tests.dir/__/task6.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48 -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task7.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\task7.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/task7.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/CMakeFiles/tests.dir/__/task7.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48 -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task8.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\task8.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/task8.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/gtests/CMakeFiles/tests.dir/__/task8.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googlemock/include -IC:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googlemock -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googlemock/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googlemock -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -IC:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/include -isystem C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab77\\task48\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab77/task48/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]
